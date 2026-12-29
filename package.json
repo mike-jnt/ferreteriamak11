@@ -1,0 +1,13 @@
+{
+  "name": "ferreteria-mike-v1-1",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Tienda ferretera demo local",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js tests/migration.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
